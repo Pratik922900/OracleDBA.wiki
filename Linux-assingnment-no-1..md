@@ -10,7 +10,5 @@
 <img width="1920" height="1080" alt="2025-07-28" src="https://github.com/user-attachments/assets/54e878f6-cf9a-4c8b-b687-b7f2dde9d87f" />
 
 5.create directoryalong with sub directory parent directory your last name sub directory sha 
-<img width="1920" height="1080" alt="2025-07-28" src="https://github.com/user-attachments/assets/a241ba32-79b3-427a-b377-0fd7d47dd644" />
-
-
+<img width="1920" height="1080" alt="2025-07-28 (3)" src="https://github.com/user-attachments/assets/d167e5f3-0f2a-4f30-a3f6-ccda858fa1b4" />
 
