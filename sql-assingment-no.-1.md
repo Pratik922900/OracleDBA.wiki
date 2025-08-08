@@ -6,3 +6,6 @@
 
 3.Show all employees whose salary greater then 4000 or less then 14000.
 <img width="1920" height="1080" alt="2025-08-08 (3)" src="https://github.com/user-attachments/assets/3e0e8059-13ee-484c-8af2-605ff380bc76" />
+
+4. List employees whose salary is greater than 5000.
+<img width="1920" height="1080" alt="2025-08-08 (4)" src="https://github.com/user-attachments/assets/a57e972d-4bc4-409a-9cac-1b9b78e54e87" />
