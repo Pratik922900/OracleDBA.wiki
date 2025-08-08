@@ -2,4 +2,4 @@
 <img width="1920" height="1080" alt="2025-08-08" src="https://github.com/user-attachments/assets/7e1249cd-8de8-4376-ade4-929f54bf3c86" />
 
 2.Retrieve the first and last names of all employees
-<img width="1920" height="1080" alt="2025-08-08" src="https://github.com/user-attachments/assets/0937bae6-45fc-4f9a-9399-5cbd3b50e6e5" />
+<img width="1920" height="1080" alt="2025-08-08 (2)" src="https://github.com/user-attachments/assets/2943043e-f215-4a67-8d80-9fa0e8d82e02" />
