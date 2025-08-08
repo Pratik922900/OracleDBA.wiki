@@ -1,11 +1,11 @@
 1. * _****select all command from employee table**
 <img width="1920" height="1080" alt="2025-08-08" src="https://github.com/user-attachments/assets/7e1249cd-8de8-4376-ade4-929f54bf3c86" />
 
-2.Retrieve the first and last names of all employees
+2.**Retrieve the first and last names of all employees**
 <img width="1920" height="1080" alt="2025-08-08 (2)" src="https://github.com/user-attachments/assets/2943043e-f215-4a67-8d80-9fa0e8d82e02" />
 
-3.Show all employees whose salary greater then 4000 or less then 14000.
+3.**Show all employees whose salary greater then 4000 or less then 14000**.
 <img width="1920" height="1080" alt="2025-08-08 (3)" src="https://github.com/user-attachments/assets/3e0e8059-13ee-484c-8af2-605ff380bc76" />
 
-4. List employees whose salary is greater than 5000.
+4. **List employees whose salary is greater than 5000.**
 <img width="1920" height="1080" alt="2025-08-08 (4)" src="https://github.com/user-attachments/assets/a57e972d-4bc4-409a-9cac-1b9b78e54e87" />
