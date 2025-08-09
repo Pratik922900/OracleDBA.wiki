@@ -15,3 +15,7 @@
 
 6.**List employees without department .**
 <img width="1920" height="1080" alt="2025-08-09 (1)" src="https://github.com/user-attachments/assets/855118cc-9d60-4942-8237-7fdd4becae24" />
+
+7. Show employees with a commission percentage
+<img width="1920" height="1080" alt="2025-08-09 (2)" src="https://github.com/user-attachments/assets/a5dced48-fa3e-404f-8bfb-7a5932b92582" />
+
