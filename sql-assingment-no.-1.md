@@ -13,4 +13,9 @@
 5.**Find employees who work in department 90.**
 <img width="1920" height="1080" alt="2025-08-09" src="https://github.com/user-attachments/assets/462ec08c-3be8-4eb9-893d-1ebe89e72a50" />
 
+6.List employees without department .
+<img width="1920" height="1080" alt="2025-08-09" src="https://github.com/user-attachments/assets/8a80d824-7bb2-4675-aed8-87e76980ce9a" />
+
+
+
 
