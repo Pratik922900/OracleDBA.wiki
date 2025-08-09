@@ -14,4 +14,4 @@
 <img width="1920" height="1080" alt="2025-08-09" src="https://github.com/user-attachments/assets/462ec08c-3be8-4eb9-893d-1ebe89e72a50" />
 
 6.**List employees without department .**
-<img width="1920" height="1080" alt="2025-07-28 (1)" src="https://github.com/user-attachments/assets/23e53284-e25d-4ed8-a89d-45dab9a5f0f3" />
+<img width="1920" height="1080" alt="2025-08-09 (1)" src="https://github.com/user-attachments/assets/855118cc-9d60-4942-8237-7fdd4becae24" />
