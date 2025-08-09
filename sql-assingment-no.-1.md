@@ -21,6 +21,8 @@
 <img width="1920" height="1080" alt="2025-08-09 (2)" src="https://github.com/user-attachments/assets/a5dced48-fa3e-404f-8bfb-7a5932b92582" />
 
 8.Get employees without a manager.
-<img width="1920" height="1080" alt="2025-08-09 (3)" src="https://github.com/user-attachments/assets/198d9368-cf8e-4073-aec2-46498942a52e" />
+<img width="1920" height="1080" alt="2025-08-09 (3)" src="https://github.com/user-attachments/assets/198d9368-cf8e-4073-aec2-46498942a52e" /
+
+
 
 
