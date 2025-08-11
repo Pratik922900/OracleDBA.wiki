@@ -4,5 +4,4 @@
 
 2. **Show the last name in lowercase for all employees whose salary is greater than**
 **cmd: select last_name, lower(last_name), salary from e
-<img width="1920" height="1080" alt="2025-08-11 (2)" src="https://github.com/user-attachments/assets/23dd1e26-71a2-4d4d-9d0e-8ba04ec7173e" />
-mployees where salary >10000.**
+<img width="1920" height="1080" alt="2025-08-11 (2)" src="https://github.com/user-attachments/assets/aeee77ff-f7ef-4739-88fd-7f703f8669a8" />
