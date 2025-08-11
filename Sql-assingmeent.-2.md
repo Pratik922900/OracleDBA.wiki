@@ -10,6 +10,11 @@
 **cmd: select last_name || ' ' || first_name "Full_name" from employees**
 <img width="1920" height="1080" alt="2025-08-12" src="https://github.com/user-attachments/assets/923c34ca-504f-48d0-9592-53c4d58097ef" />
 
+4. **Extract the first 4 characters of each employee's first name.**
+**cmd: select first_name, substr(first_name,1,4) from employees;**
+
+
+
 
 
 
